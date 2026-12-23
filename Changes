@@ -1,6 +1,8 @@
 Revision history for Perl extension Template::Plugin::LinkTarget
 
 {{$NEXT}}
+    - CI now calls the shared "dzil-ci.yml" workflow from dzil-github-actions,
+      instead of carrying its own copy.
 
 0.04      2021-01-12 11:30:39-08:00 America/Vancouver
     - Fix version dependency on Template, which got lost in DZil switch.
